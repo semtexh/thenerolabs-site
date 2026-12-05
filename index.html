@@ -256,6 +256,14 @@ h1 em {
   border-color: var(--gold); color: var(--gold);
 }
 .card-actions a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.card-languages { margin-top: 0.65rem; }
+.card-languages summary {
+  cursor: pointer; width: fit-content; min-height: 44px;
+  padding-block: 0.6rem; color: var(--dim); font-size: 0.85rem;
+}
+.card-languages summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.card-languages .card-actions { margin-top: 0.35rem; }
+
 
 
 /* ─── ABOUT ─── */
@@ -444,6 +452,18 @@ footer {
         <a href="https://apps.apple.com/app/apple-store/id6763850066?pt=128311453&amp;ct=thenerolabs_home&amp;mt=8" aria-label="Download BallisticEdge Pro on the App Store">App Store</a>
         <a href="https://ballisticedge.app/">BallisticEdge website</a>
       </div>
+      <details class="card-languages">
+        <summary>Website languages</summary>
+        <nav class="card-actions" aria-label="BallisticEdge website languages">
+          <a href="https://ballisticedge.app/" lang="en" hreflang="en">English</a>
+          <a href="https://ballisticedge.app/tr.html" lang="tr" hreflang="tr">Türkçe</a>
+          <a href="https://ballisticedge.app/es.html" lang="es" hreflang="es">Español</a>
+          <a href="https://ballisticedge.app/de.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="https://ballisticedge.app/fr.html" lang="fr" hreflang="fr">Français</a>
+          <a href="https://ballisticedge.app/it.html" lang="it" hreflang="it">Italiano</a>
+          <a href="https://ballisticedge.app/ar.html" lang="ar" hreflang="ar" dir="rtl">العربية</a>
+        </nav>
+      </details>
     </article>
 
     <a href="#" class="product-card">
